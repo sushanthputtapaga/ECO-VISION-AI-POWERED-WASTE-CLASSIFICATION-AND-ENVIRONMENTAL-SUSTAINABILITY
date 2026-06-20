@@ -1,0 +1,2 @@
+# ECO-VISION-AI-POWERED-WASTE-CLASSIFICATION-AND-ENVIRONMENTAL-SUSTAINABILITY
+EcoVision is an intelligent Waste Detection and Recycling Incentive System developed to promote environmental sustainability and responsible waste management.Leveraging real-time image recognition technology,EcoVision automatically detects and classifies various types of waste ensuring accurate reporting to relevant authorities for timely collect
